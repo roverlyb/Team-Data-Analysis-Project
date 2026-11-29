@@ -1,7 +1,8 @@
 Can Better Sleep Offset The Effects Of Heavy Social Media Use?
 
 That is the hypothesis we want to answer using Excel, Tableau, and Python presented on Google Slides (but it's converted
-on PDF). I teamed up with a group member to do this (it was a BrainStation project). 
+on PDF). I teamed up with a group member to do this (it was a BrainStation project). Here's the link below of the course:
+https://brainstation.io/course/online/data-analytics
 
 I used Excel & Python while my teammate used Tableau to make clean dashboards.
 My work is on slides 5-8 (used Python for the correlation heatmap in slide 5 & used Excel Pivot Tables & Graphs on slides 6-8)
