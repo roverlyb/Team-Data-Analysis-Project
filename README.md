@@ -11,3 +11,5 @@ There's a PDF of our presentation that puts our work together, an Excel file of 
 on the work of my teammate.
 
 Kaggle dataset - https://www.kaggle.com/datasets/harishyadav0506/impact-of-social-media-on-life
+
+Finished in October 15, 2026.
